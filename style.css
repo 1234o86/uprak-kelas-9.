@@ -1,0 +1,81 @@
+:root {
+    --primary: #27ae60;
+    --dark: #2c3e50;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f2f5;
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1498837167922-ddd27525d352?q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: -50px auto 50px;
+    padding: 0 15px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.8s ease all;
+}
+
+.card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.img-box {
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+}
+
+.info { padding: 25px; }
+
+.category {
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    padding: 6px 15px;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+/* Warna Kategori */
+.carb { background: #e3f2fd; color: #1976d2; }
+.protein { background: #fbe9e7; color: #d84315; }
+.protein-v { background: #fffde7; color: #fbc02d; } /* Kuning Tempe */
+.veggie { background: #e8f5e9; color: #2e7d32; }
+.fruit-a { background: #ffebee; color: #c62828; }
+.fruit-p { background: #fff3e0; color: #ef6c00; }
+.water { background: #e1f5fe; color: #0288d1; }
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
